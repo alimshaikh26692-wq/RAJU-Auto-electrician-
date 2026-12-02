@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111111">
+<title>RAJU AUTO ELECTRICIAN</title>
+<style>
+:root{--yellow:#ffd400;--black:#111;--panel:#1d1d1d;--muted:#bdbdbd}
+*{box-sizing:border-box}body{margin:0;background:#101010;color:#fff;font-family:Arial,sans-serif}
+header{background:#171717;padding:22px 18px;text-align:center;border-bottom:3px solid var(--yellow)}
+.logo{width:62px;height:62px;border:2px solid var(--yellow);border-radius:16px;margin:0 auto 10px;display:grid;place-items:center;font-size:30px}
+h1{font-size:22px;color:var(--yellow);margin:5px 0}header p{margin:5px 0;color:#ddd;font-size:13px}
+main{max-width:620px;margin:auto;padding:16px}
+.hero{background:linear-gradient(135deg,#292929,#151515);border:1px solid #393939;border-radius:18px;padding:20px;margin:8px 0 16px}
+.hero h2{color:var(--yellow);margin:0 0 8px}.hero p{color:#ddd;line-height:1.5;margin:0}
+h3{color:var(--yellow);font-size:18px;margin:22px 0 12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.service{background:var(--panel);border:1px solid #383838;border-radius:14px;padding:14px}
+.service b{display:block;margin-bottom:7px}.price{color:var(--yellow);font-weight:bold}
+.small{font-size:12px;color:var(--muted);line-height:1.45}
+.card{background:var(--panel);border:1px solid #383838;border-radius:14px;padding:15px;margin:10px 0}
+label{display:block;font-size:13px;color:#ddd;margin:12px 0 6px}
+input,select,textarea{width:100%;padding:12px;border-radius:10px;border:1px solid #555;background:#101010;color:white;font-size:15px}
+textarea{min-height:76px;resize:vertical}
+button,.btn{display:block;width:100%;border:0;border-radius:11px;padding:13px 14px;background:var(--yellow);color:#111;font-weight:bold;font-size:15px;text-align:center;text-decoration:none;margin-top:10px;cursor:pointer}
+.secondary{background:#2b2b2b;color:#fff;border:1px solid #555}
+.address{line-height:1.6;color:#eee}.contact{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+footer{text-align:center;color:#999;font-size:12px;padding:22px}
+@media(max-width:380px){.grid{grid-template-columns:1fr}.contact{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">🚜</div>
+  <h1>RAJU AUTO ELECTRICIAN</h1>
+  <p>Tractor Starter • Alternator • Electrical Service</p>
+</header>
+<main>
+  <section class="hero">
+    <h2>आपके ट्रैक्टर की इलेक्ट्रिकल सर्विस</h2>
+    <p>Starter और Alternator Repair, Wiring तथा Light Repair के लिए बुकिंग करें। Garage और Home/Field Service उपलब्ध।</p>
+  </section>
+
+  <h3>हमारी सर्विस और फीस</h3>
+  <section class="grid">
+    <div class="service"><b>⚙️ Starter Repair</b><span class="price">₹450 Labour</span><div class="small">पार्ट्स का चार्ज अलग</div></div>
+    <div class="service"><b>🔋 Alternator Repair</b><span class="price">₹450 Labour</span><div class="small">पार्ट्स का चार्ज अलग</div></div>
+    <div class="service"><b>🔌 Wiring Service</b><span class="price">काम के अनुसार</span></div>
+    <div class="service"><b>💡 Light Repair</b><span class="price">काम के अनुसार</span></div>
+  </section>
+  <p class="small">नोट: Starter और Alternator के replacement parts की कीमत Labour Charge से अलग होगी। अंतिम खर्च जांच के बाद बताया जाएगा।</p>
+
+  <h3>सर्विस बुक करें</h3>
+  <section class="card">
+    <form id="booking">
+      <label>आपका नाम *</label><input id="name" required placeholder="अपना नाम लिखें">
+      <label>मोबाइल नंबर *</label><input id="mobile" required inputmode="tel" placeholder="आपका मोबाइल नंबर">
+      <label>ट्रैक्टर का मॉडल</label><input id="tractor" placeholder="जैसे Mahindra 575">
+      <label>कौन-सी सर्विस चाहिए? *</label>
+      <select id="service" required>
+        <option value="">सर्विस चुनें</option><option>Starter Repair – ₹450 Labour</option>
+        <option>Alternator Repair – ₹450 Labour</option><option>Wiring Service – काम के अनुसार</option>
+        <option>Light Repair – काम के अनुसार</option><option>Other Electrical Work</option>
+      </select>
+      <label>सर्विस कहां चाहिए? *</label>
+      <select id="place" required><option value="">जगह चुनें</option><option>Garage पर</option><option>घर / खेत पर</option></select>
+      <label>पता और समस्या की जानकारी</label><textarea id="details" placeholder="अपना गांव/पता और ट्रैक्टर की समस्या लिखें"></textarea>
+      <button type="submit">WhatsApp पर बुकिंग तैयार करें</button>
+    </form>
+    <p class="small">बुकिंग मैसेज तैयार होने के बाद नीचे दिए गए दोनों WhatsApp नंबर पर अलग-अलग Send करें।</p>
+    <div id="sendLinks"></div>
+  </section>
+
+  <h3>हमसे संपर्क करें</h3>
+  <section class="card">
+    <div class="contact">
+      <a class="btn" href="tel:9029131302">📞 9029131302</a>
+      <a class="btn" href="tel:9923415139">📞 9923415139</a>
+    </div>
+    <div class="address" style="margin-top:14px">📍 <b>Garage Address</b><br>Nandanwan Hotel के सामने,<br>Prakasha Road, Shahada,<br>District Nandurbar, Maharashtra – 425409</div>
+    <a class="btn secondary" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Nandanwan+Hotel%2C+Prakasha+Road%2C+Shahada%2C+Nandurbar%2C+Maharashtra+425409">Google Maps पर पता देखें</a>
+  </section>
+</main>
+<footer>RAJU AUTO ELECTRICIAN · धन्यवाद 🙏</footer>
+<script>
+let bookingText = "";
+document.getElementById('booking').addEventListener('submit', function(e){
+ e.preventDefault();
+ const v=id=>document.getElementById(id).value.trim();
+ bookingText = `RAJU AUTO ELECTRICIAN - New Service Booking%0A`+
+ `Name: ${encodeURIComponent(v('name'))}%0A`+
+ `Mobile: ${encodeURIComponent(v('mobile'))}%0A`+
+ `Tractor: ${encodeURIComponent(v('tractor')||'Not provided')}%0A`+
+ `Service: ${encodeURIComponent(v('service'))}%0A`+
+ `Service location: ${encodeURIComponent(v('place'))}%0A`+
+ `Address / Problem: ${encodeURIComponent(v('details')||'Not provided')}`;
+ document.getElementById('sendLinks').innerHTML =
+ `<a class="btn" target="_blank" rel="noopener" href="https://wa.me/919029131302?text=${bookingText}">WhatsApp 1 पर भेजें · 9029131302</a>`+
+ `<a class="btn" target="_blank" rel="noopener" href="https://wa.me/919923415139?text=${bookingText}">WhatsApp 2 पर भेजें · 9923415139</a>`;
+ document.getElementById('sendLinks').scrollIntoView({behavior:'smooth'});
+});
+</script>
+</body>
+</html>

@@ -1,0 +1,23 @@
+मोबाइल से APK बनाने के चरण:
+
+1) ZIP को मोबाइल में डाउनलोड करें और File Manager से Extract करें।
+2) https://github.com/new खोलें।
+3) Repository name: raju-auto-electrician रखें।
+4) Public चुनें (GitHub Actions चलाने के लिए आसान), फिर Create repository दबाएं।
+5) Repository में Add file > Upload files चुनें।
+6) Extract किए हुए project के अंदर की सभी फाइलें और folders अपलोड करें। ZIP फाइल अकेली अपलोड न करें।
+   खास ध्यान: .github folder भी अपलोड होना चाहिए। अगर file picker में hidden folders न दिखें,
+   तो GitHub website पर Add file > Create new file से .github/workflows/build-apk.yml बनाकर
+   ZIP के उसी नाम की workflow सामग्री paste करें।
+7) Commit changes दबाएं।
+8) ऊपर Actions tab खोलें। "Build RAJU AUTO ELECTRICIAN APK" workflow चुनें।
+9) अगर workflow manual run दिखे तो Run workflow दबाएं। Push के बाद build अपने-आप भी शुरू होगा।
+10) Build सफल होने पर workflow run खोलें, नीचे Artifacts में
+    RAJU-AUTO-ELECTRICIAN-APK डाउनलोड करें। ZIP के अंदर app-debug.apk मिलेगा।
+11) APK खोलकर Install करें। Android पूछे तो Chrome/Files के लिए "Install unknown apps" अनुमति दें।
+
+जरूरी:
+- GitHub password/OTP किसी को न दें।
+- यह debug APK है; निजी परीक्षण/सीधे शेयर के लिए है। Play Store के लिए signed release build,
+  privacy policy और developer account की अलग प्रक्रिया होगी।
+- App booking मैसेज दोनों WhatsApp नंबर पर अलग-अलग भेजने के लिए लिंक देता है।
